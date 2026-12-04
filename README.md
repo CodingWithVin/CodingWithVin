@@ -11,7 +11,7 @@ Some Programming Languages I've Worked With:
 - HTML/CSS
 
 Fun Facts:
-- I'm learning how to be a producer
+- I'm learning how to be a Deejay
 - My favorite pastry is cheesecake
 - All of my names (first, middle, last) are popular surnames
 
